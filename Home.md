@@ -1,6 +1,10 @@
 `unzippo` is a thin wrapper around [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip) that does all the actual job. The only thing `unzippo` provides is a procedural API for atomic operations. 
 
-"Atomic" means the zip file is opened, its central directory is read and then the resources are disposed for each separate call. In most cases, this cause no significant overhead but allows to write simpler, cleaner and easier to maintain code. 
+"Atomic" means a zip file is opened, its central directory is read and then the resources are disposed for each separate call. In most cases, this cause no significant overhead but allows to write simpler, and cleaner code.
+
+Since the [async API](https://www.npmjs.com/package/node-stream-zip#async-api) is implemented by original `node-stream-zip`, there is little sense left to wrap it any more.
+
+Still, one may prefer to use one liners instead of coping with the [mandatory](https://www.npmjs.com/package/node-stream-zip#async-api:~:text=//%20Do%20not%20forget%20to%20close%20the%20file%20once%20you%27re%20done%0Aawait%20zip.close()%3B) asynchronous `.close()`.
 
 ## Installation
 
