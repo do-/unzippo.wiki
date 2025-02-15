@@ -49,7 +49,7 @@ returns exactly the same data structure as `node-stream-zip`'s `zip.entries()`:
 ## Extracting a file as a stream
 
 ```js
-await zip.open (zipFileName, entryPath)
+const in = await zip.open (zipFileName, entryPath) // .pipe (myXform)...
 ```
 
 returns the binary readable stream corresponding to `entryPath` inside `zipFileName`.
