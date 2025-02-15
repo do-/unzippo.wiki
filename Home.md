@@ -17,14 +17,14 @@ npm install unzippo
 ```
 const zip = require ('unzippo')
 
-let entries = await zip.list ('/some/archive.zip')
+const entries = await zip.list ('/some/archive.zip')
 
 (await zip.open ('/some/archive.zip', 'logs/access.log')).pipe (process.stdout)
 
-let txt   = await zip.read ('/some/archive.zip', 'README.txt')
-let wenzi = await zip.read ('/some/archive.zip', 'README.txt.zh', 'ucs2')
+const txt   = await zip.read ('/some/archive.zip', 'README.txt')
+const wenzi = await zip.read ('/some/archive.zip', 'README.txt.zh', 'ucs2')
 
-let buf   = await zip.get  ('/some/archive.zip', 'images/0.gif')
+const buf   = await zip.get  ('/some/archive.zip', 'images/0.gif')
 ```
 
 ## Listing the archive content
