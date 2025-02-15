@@ -1,4 +1,4 @@
-This is a thin wrapper around [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip) that does all the actual job. The only thing `unzip-stream` provides is a procedural API for atomic operations. 
+`unzippo` is a thin wrapper around [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip) that does all the actual job. The only thing `unzippo` provides is a procedural API for atomic operations. 
 
 "Atomic" means the zip file is opened, its central directory is read and then the resources are disposed for each separate call. In most cases, this cause no significant overhead but allows to write simpler, cleaner and easier to maintain code. 
 
