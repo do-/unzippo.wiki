@@ -1,8 +1,4 @@
-# unzippo
-
-One-liner approach to safely read streams from zip files.
-
-This is a thin wrapper around `node-stream-zip` that does all the actual job. The only thing `unzip-stream` provides is a procedudal API for atomic operations (as opposed to the original callback oriented OO API). 
+This is a thin wrapper around [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip) that does all the actual job. The only thing `unzip-stream` provides is a procedural API for atomic operations. 
 
 "Atomic" means the zip file is opened, its central directory is read and then the resources are disposed for each separate call. In most cases, this cause no significant overhead but allows to write simpler, cleaner and easier to maintain code. 
 
