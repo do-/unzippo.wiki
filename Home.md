@@ -14,7 +14,7 @@ npm install unzippo
 
 ## Basic usage
 
-```
+```js
 const zip = require ('unzippo')
 
 const entries = await zip.list ('/some/archive.zip')
@@ -29,7 +29,7 @@ const buf   = await zip.get  ('/some/archive.zip', 'images/0.gif')
 
 ## Listing the archive content
 
-```
+```js
 await zip.list (zipFileName)
 ```
 
@@ -48,7 +48,7 @@ returns exactly the same data structure as `node-stream-zip`'s `zip.entries()`:
 
 ## Extracting a file as a stream
 
-```
+```js
 await zip.open (zipFileName, entryPath)
 ```
 
@@ -60,13 +60,13 @@ This is the preferred, recommended way to read files from zip archives as it cau
 
 For a small file, it may be acceptable to read it at once, in form of `Buffer`:
 
-```
+```js
 await zip.get (zipFileName, entryPath)
 ```
 
 In most cases, such files have text content, so it's handier to have it as a `String`:
 
-```
+```js
 await zip.read (zipFileName, entryPath)
 await zip.read (zipFileName, entryPath, encoding)
 ```
