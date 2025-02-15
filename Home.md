@@ -61,12 +61,12 @@ This is the preferred, recommended way to read files from zip archives as it cau
 For a small file, it may be acceptable to read it at once, in form of `Buffer`:
 
 ```js
-await zip.get (zipFileName, entryPath)
+const buf = await zip.get (zipFileName, entryPath)
 ```
 
 In most cases, such files have text content, so it's handier to have it as a `String`:
 
 ```js
-await zip.read (zipFileName, entryPath)
-await zip.read (zipFileName, entryPath, encoding)
+const txt = await zip.read (zipFileName, entryPath) // utf8
+const txt = await zip.read (zipFileName, entryPath, encoding)
 ```
