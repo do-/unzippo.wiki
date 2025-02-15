@@ -30,7 +30,7 @@ const buf   = await zip.get  ('/some/archive.zip', 'images/0.gif')
 ## Listing the archive content
 
 ```js
-await zip.list (zipFileName)
+const entries = await zip.list (zipFileName)
 ```
 
 returns exactly the same data structure as `node-stream-zip`'s `zip.entries()`: 
